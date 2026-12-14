@@ -70,3 +70,6 @@ flows:
       sentence: $steps.get_chuck_norris_joke_with_category.outputs.sentence
       detected_source_language: $steps.translate_sentence_with_deepl.outputs.detected_source_language
       french_fact: $steps.translate_sentence_with_deepl.outputs.french_fact
+    analytics:
+      category: $inputs.category
+      french_fact: $steps.translate_sentence_with_deepl.outputs.french_fact
